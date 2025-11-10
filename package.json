@@ -1,5 +1,5 @@
 {
-  "name": "voyp-mcp",
+  "name": "@iflow-mcp/voyp-mcp",
   "version": "0.1.0",
   "description": "Voyp Model Context Protocol server",
   "author": "Control Space BV",
